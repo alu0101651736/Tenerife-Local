@@ -1,5 +1,9 @@
 # Tenerife Local 
 Descubriendo gemas locales
+
+[![CI](https://github.com/alu0101651736/Tenerife-Local/actions/workflows/ci.yml/badge.svg)](https://github.com/alu0101651736/Tenerife-Local/actions/workflows/ci.yml)
+[![Coveralls](https://github.com/alu0101651736/Tenerife-Local/actions/workflows/coveralls.yml/badge.svg)](https://github.com/alu0101651736/Tenerife-Local/actions/workflows/coveralls.yml)
+
 ## arquitectura
 
 frontend - Vue.js
